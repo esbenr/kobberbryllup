@@ -11,8 +11,8 @@ eller runtime-server. Den eneste JavaScript er `upload.js` til billedupload.
   `<ul class="guest-list">` med ét `<li>Navn</li>` pr. gæst eller par.
 - Udseendet ligger i `styles.css`.
 - `assets/photos/` indeholder billederne: `mark.jpg` er det store billede
-  øverst, `kys.jpg` står ved hilsenen, og `ringe.jpg`, `skoven.jpg`,
-  `buket.jpg` og `kram.jpg` udgør billedrækken. Udskift en fil med et nyt
+  øverst, `kys.jpg` står ved hilsenen, og `fest-1.jpg` til `fest-8.jpg` udgør
+  billedrækken. Udskift en fil med et nyt
   billede med samme navn for at skifte det. Filerne med `-900`/`-1200` er
   mindre udgaver til mobil.
 - Skrifttypen Cormorant Garamond ligger lokalt i `assets/fonts/` (OFL-licens),

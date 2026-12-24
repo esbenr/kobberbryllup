@@ -189,7 +189,7 @@ main > section { width: var(--wrap); margin-inline: auto; }
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: .5rem;
-  margin-block: clamp(4rem, 9vw, 7rem);
+  margin-block: 0 clamp(4rem, 9vw, 7rem);
 }
 
 .photo-band img { width: 100%; aspect-ratio: 1; object-fit: cover; }
