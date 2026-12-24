@@ -163,7 +163,6 @@ main > section { width: var(--wrap); margin-inline: auto; }
 
 .welcome-image { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 60% 50%; border-radius: 1.5rem; }
 .welcome-copy > p:not(.eyebrow):not(.signature) { color: var(--muted); max-width: 32rem; }
-.welcome-copy .intro { font-size: 1.2rem; color: var(--ink); }
 .signature { margin-top: 2rem; font-size: .9rem; color: var(--muted); }
 .signature span { display: block; font: italic 2.2rem var(--serif); color: var(--copper); }
 
@@ -183,25 +182,8 @@ main > section { width: var(--wrap); margin-inline: auto; }
 }
 
 .button:hover { background: #713a1e; border-color: #713a1e; }
-.button-outline { background: transparent; color: var(--copper); }
-.button-outline:hover { background: var(--copper); color: #fff; }
-
-.invitation-section {
-  padding: clamp(3.5rem, 8vw, 6rem) clamp(1.5rem, 5vw, 5rem);
-  background: var(--surface);
-  border-radius: 1.5rem;
-}
 
 .section-heading { margin-bottom: 3rem; text-align: center; }
-.invitation-layout { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2.5rem, 6vw, 5rem); align-items: center; }
-.invitation-image { display: block; border-radius: .5rem; overflow: hidden; box-shadow: 0 30px 60px -20px #3b25144d; transition: transform .3s; }
-.invitation-image:hover { transform: translateY(-4px); }
-.invitation-image img { width: 100%; }
-.event-details { margin-block: 0 2rem; }
-.event-details > div { padding-block: 1rem; border-bottom: 1px solid var(--line); }
-.event-details dt { color: var(--copper); text-transform: uppercase; letter-spacing: .16em; font-size: .72rem; font-weight: 600; }
-.event-details dd { margin: .3rem 0 0; font: 1.5rem/1.3 var(--serif); font-variant-numeric: lining-nums; }
-.file-type { font-size: .78rem; }
 
 .photo-band {
   display: grid;
@@ -212,24 +194,6 @@ main > section { width: var(--wrap); margin-inline: auto; }
 
 .photo-band img { width: 100%; aspect-ratio: 1; object-fit: cover; }
 
-.toastmaster {
-  padding: clamp(3.5rem, 8vw, 6rem) 1.5rem;
-  background: var(--plum);
-  border-radius: 1.5rem;
-  color: #f3ece2;
-  text-align: center;
-}
-
-.toastmaster .eyebrow { color: var(--copper-light); }
-.toastmaster > p:not(.eyebrow) { max-width: 38rem; margin-inline: auto; color: #e6ddd0; }
-.toastmaster strong { color: #fff; font-weight: 600; }
-.phone-link { display: inline-block; margin-top: 1rem; color: #fff; font: clamp(2.6rem, 6vw, 3.6rem) var(--serif); font-variant-numeric: lining-nums; text-decoration: none; }
-.phone-link:hover { color: var(--copper-light); }
-.phone-link:focus-visible { outline-color: var(--copper-light); }
-.phone-label { display: block; color: var(--copper-light); font: 600 .75rem var(--sans); letter-spacing: .22em; text-transform: uppercase; }
-
-.wishes { padding-block: clamp(4.5rem, 10vw, 7rem); text-align: center; }
-.wishes > p:not(.eyebrow) { max-width: 30rem; margin-inline: auto; margin-bottom: 2rem; color: var(--muted); }
 
 .photo-upload { padding-block: clamp(3.5rem, 8vw, 5rem) clamp(4.5rem, 10vw, 7rem); border-top: 1px solid var(--line); text-align: center; }
 .photo-upload > p:not(.eyebrow, .upload-summary) { max-width: 32rem; margin-inline: auto; margin-bottom: 2rem; color: var(--muted); }
@@ -261,9 +225,8 @@ footer a:focus-visible { outline-color: var(--copper-light); }
 .footer-names { margin-bottom: .4rem; color: #fff; font: italic 2.2rem var(--serif); }
 
 @media (max-width: 900px) {
-  .welcome, .invitation-layout { grid-template-columns: 1fr; }
+  .welcome { grid-template-columns: 1fr; }
   .welcome-image { max-width: 420px; justify-self: center; }
-  .invitation-image { max-width: 440px; justify-self: center; }
   .guest-columns { grid-template-columns: 1fr; }
 }
 
@@ -275,6 +238,5 @@ footer a:focus-visible { outline-color: var(--copper-light); }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .invitation-image { transition: none; }
   .hero-image { animation: none; }
 }

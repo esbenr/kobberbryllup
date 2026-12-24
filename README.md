@@ -6,12 +6,10 @@ En enkel, responsiv hjemmeside til vores kobberbryllup, bygget til GitHub Pages.
 Åbn `index.html` direkte i en browser. Der er ingen afhængigheder, byggetrin
 eller runtime-server. Den eneste JavaScript er `upload.js` til billedupload.
 
-- Redigér hilsen, festoplysninger, toastmaster og ønskesky i `index.html`.
+- Redigér hilsenen i `index.html`.
 - Gæstelisten er delt i Familie, Venner og Kolleger. Hver gruppe har en
   `<ul class="guest-list">` med ét `<li>Navn</li>` pr. gæst eller par.
 - Udseendet ligger i `styles.css`.
-- `assets/invitation.png` er invitationen uden gæstenavne, som vises på siden.
-  `assets/invitation.pdf` er en PDF-kopi lavet fra det samme billede.
 - `assets/photos/` indeholder billederne: `mark.jpg` er det store billede
   øverst, `kys.jpg` står ved hilsenen, og `ringe.jpg`, `skoven.jpg`,
   `buket.jpg` og `kram.jpg` udgør billedrækken. Udskift en fil med et nyt
@@ -19,11 +17,10 @@ eller runtime-server. Den eneste JavaScript er `upload.js` til billedupload.
   mindre udgaver til mobil.
 - Skrifttypen Cormorant Garamond ligger lokalt i `assets/fonts/` (OFL-licens),
   så siden ikke henter noget fra tredjeparter.
-
 - Billedupload: se afsnittet nedenfor. Sektionen er skjult, indtil der er
   indsat en upload-adresse.
 
-Siden og dens filer er offentlige, inklusive telefonnumre og gæstelisten.
+Siden og dens filer er offentlige, inklusive gæstelisten.
 
 ## GitHub Pages
 
